@@ -1,0 +1,16 @@
+# Core deep learning
+tensorflow>=2.16,<2.20
+numpy>=1.26,<3.0
+pandas>=2.0
+
+# Dataset download
+kagglehub>=0.2
+
+# Metrics and plotting
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+
+# Web interface
+streamlit>=1.36
+Pillow>=10.0
