@@ -39,6 +39,6 @@ cd brain-tumor-detection
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Developed during my internship at Blackbucks Pvt Ltd.
+Developed during my internship at Blackbucks Education Pvt Ltd.
 ## Author
 Shaik Afrose, B.Tech CSE (Data Science), Annamacharya University
